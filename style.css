@@ -1,59 +1,57 @@
 /* ICT and its Tools - style.css */
 
-/* ---------- Whole document ---------- */
+/* the whole document */
 body {
-    background-color: #8a8b73;
+    background-color: gray;
     font-family: Calibri, Arial, sans-serif;
     color: #2b2d1e;
-    margin: 0;
-    padding: 30px 0;
 }
 
-/* ---------- Each section = one A4 page ---------- */
+/* each section = one A4 page */
 .page {
-    width: 21cm;
-    min-height: 29.7cm;
-    padding: 2cm;
-    margin: 0 auto 30px auto;
     background-color: #c3c49e;
-    box-sizing: border-box;
-    page-break-after: always;
+    width: 16cm;
+    height: 25.7cm;
+    padding: 2cm 2.5cm;
+    margin: 20px auto;
+    position: relative;
 }
 
-/* ---------- Titles ---------- */
-h1 {
-    font-size: 40px;
-    margin: 120px 0;
+/* page number at the bottom */
+.num {
+    position: absolute;
+    bottom: 1cm;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    font-size: 12px;
 }
+
+/* titles */
+h1 {
+    font-size: 36px;
+    margin: 100px 0 150px 0;
+}
+
 h2 {
-    color: #353824;
-    font-size: 24px;
-    border-bottom: 2px solid #353824;
-    padding-bottom: 5px;
-    margin-top: 30px;
+    font-size: 26px;
+    font-weight: normal;
 }
 
 h3 {
-    color: #353824;
-    font-size: 18px;
-    margin-bottom: 5px;
+    font-size: 17px;
 }
 
-p, li {
-    font-size: 15px;
-    line-height: 1.5;
-}
-
-/* ---------- Cover page ---------- */
+/* cover page */
 .cover {
     text-align: center;
 }
 
 .cover img {
-    margin: 40px 0 120px 0;
+    margin-bottom: 330px;
 }
 
-/* ---------- Table of contents ---------- */
+/* table of contents */
 .table_of_contents ul {
     list-style: none;
     padding-left: 20px;
@@ -64,24 +62,31 @@ p, li {
 }
 
 .table_of_contents a {
+    display: flex;
     color: #2b2d1e;
     text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
 }
 
-.table_of_contents a:hover {
-    text-decoration: underline;
+/* the dotted line between the title and the page number */
+.dots {
+    flex: 1;
+    border-bottom: 1px dotted #2b2d1e;
+    margin: 0 5px 4px 5px;
 }
 
-/* ---------- Note boxes ---------- */
+/* boxes */
 .note {
-    background-color: #e9e9d7;
-    border: 1px solid #353824;
-    border-radius: 8px;
+    background-color: #f4f4f0;
+    border: 1px solid gray;
+    box-shadow: 3px 3px 5px gray;
     padding: 5px 15px;
-    margin: 30px 0;
+    margin: 80px 20px 0 20px;
+    font-size: 13px;
 }
 
-/* ---------- Table ---------- */
+/* table */
 table {
     width: 100%;
     border-collapse: collapse;
@@ -89,21 +94,21 @@ table {
 
 table, th, td {
     border: 1px solid #353824;
+    padding: 6px;
+    font-size: 14px;
 }
 
 th {
     background-color: #353824;
     color: white;
-    padding: 8px;
     text-align: left;
 }
 
 td {
     background-color: #e9e9d7;
-    padding: 8px;
 }
 
-/* ---------- Pie chart (35, 25, 20, 12, 8) ---------- */
+/* pie chart */
 .pie {
     display: inline-block;
     vertical-align: middle;
@@ -113,114 +118,116 @@ td {
     margin: 20px 40px;
     position: relative;
     background: conic-gradient(
-        #353824 0% 35%,
+        #3b3e27 0% 35%,
         #77785c 35% 60%,
-        #a5a68a 60% 80%,
+        #a7a890 60% 80%,
         #d8d8c5 80% 92%,
-        #f3f3ea 92% 100%
+        #f2f2e4 92% 100%
     );
 }
 
+/* the percentages on the pie */
 .pie span {
     position: absolute;
-    font-size: 14px;
     font-weight: bold;
-    transform: translate(-50%, -50%);
 }
 
-.pie .p1 { left: 168px; top: 80px;  color: white; }
-.pie .p2 { left: 120px; top: 174px; color: white; }
-.pie .p3 { left: 43px;  top: 132px; }
-.pie .p4 { left: 48px;  top: 59px;  }
-.pie .p5 { left: 89px;  top: 28px;  }
+.p1 { top: 70px;  left: 150px; color: white; }
+.p2 { top: 165px; left: 105px; color: white; }
+.p3 { top: 120px; left: 25px; }
+.p4 { top: 50px;  left: 30px; }
+.p5 { top: 20px;  left: 80px; }
+
+/* the legend next to the pie */
 .legend {
     display: inline-block;
     vertical-align: middle;
     list-style: none;
 }
 
-/* the colored square before each legend line */
 .legend li {
-    border-left: 18px solid;
+    border-left: 15px solid;
     padding-left: 10px;
-    margin: 8px 0;
+    margin: 10px 0;
 }
 
-.legend li:nth-child(1) { border-color: #353824; }
+.legend li:nth-child(1) { border-color: #3b3e27; }
 .legend li:nth-child(2) { border-color: #77785c; }
-.legend li:nth-child(3) { border-color: #a5a68a; }
+.legend li:nth-child(3) { border-color: #a7a890; }
 .legend li:nth-child(4) { border-color: #d8d8c5; }
-.legend li:nth-child(5) { border-color: #f3f3ea; }
+.legend li:nth-child(5) { border-color: #f2f2e4; }
 
-/* -——— Column chart (values out of 10) -——— */
+/* bar chart */
 .columns {
     display: flex;
     align-items: flex-end;
     justify-content: space-around;
     height: 250px;
-    border-left: 2px solid #353824;
-    border-bottom: 2px solid #353824;
-    margin: 30px 0 0 0;
-    padding: 0 10px;
-    background: repeating-linear-gradient(
-        to top,
-        #a5a68a 0px,
-        #a5a68a 1px,
-        transparent 1px,
-        transparent 50px
-    );
+    margin: 50px 0 50px 60px;
+    border-left: 1px solid #9a9b7b;
+    border-bottom: 1px solid #9a9b7b;
+    position: relative;
+    /* a horizontal line every 50px (= 2 points) */
+    background-image: linear-gradient(#9a9b7b 1px, transparent 1px);
+    background-size: 100% 50px;
 }
 
+/* the numbers 10, 8, 6, 4, 2, 0 on the left */
+.yaxis {
+    position: absolute;
+    left: -25px;
+    top: -9px;
+}
+
+.yaxis p {
+    height: 50px;
+    margin: 0;
+    font-size: 12px;
+}
+
+/* the title on the left, turned up */
+.ytitle {
+    position: absolute;
+    left: -130px;
+    top: 115px;
+    width: 160px;
+    margin: 0;
+    font-size: 13px;
+    transform: rotate(-90deg);
+}
+
+/* one bar + its number above + its name under */
 .col {
-    width: 60px;
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
+    width: 50px;
+    text-align: center;
+    font-size: 13px;
+    font-weight: bold;
     position: relative;
 }
 
 .bar {
     background-color: #353824;
-    color: white;
-    text-align: center;
-    font-weight: bold;
-    padding-top: 5px;
+    margin-top: 4px;
 }
 
-.h7  { height: 70%; }
-.h8  { height: 80%; }
-.h9  { height: 90%; }
-.h10 { height: 100%; }
+/* 25px for each point */
+.h7  { height: 175px; }
+.h8  { height: 200px; }
+.h9  { height: 225px; }
+.h10 { height: 250px; }
 
 .col p {
     position: absolute;
-    bottom: -40px;
-    width: 100%;
+    bottom: -28px;
+    left: -25px;
+    width: 100px;
     margin: 0;
-    text-align: center;
-    font-size: 13px;
+    font-size: 12px;
+    font-weight: normal;
 }
 
-.axis {
-    margin-top: 45px;
-    text-align: center;
-    font-style: italic;
-}
-/* ---------- Links ---------- */
+/* links */
 a {
     color: #353824;
-    overflow-wrap: anywhere;
-}
-
-/* ---------- Printing ---------- */
-@media print {
-    body {
-        background-color: white;
-        padding: 0;
-    }
-
-    .page {
-        margin: 0;
-    }
+    word-wrap: break-word;
 }
