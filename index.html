@@ -10,57 +10,59 @@
 <body>
     <!--Each section represents a page -->
     <!--(CSS): A4 page, center all text-->
+    
     <section class="page cover">
         <p>USTHB - B.Sc. in Computer Science</p>
-        <h1>ICT AND ITS TOOLS</h1>
+        <h1>TIC AND ITS TOOLS</h1>
         <!--(CSS): olive background like the Word cover-->
         <img src="icons.jpg" alt="Cloud, computer and Git icons" width="250">
-        <p>Group members: Aguenarous Anes, Meradef Taieb Abderraouf, Belaati Amani</p>
-        <p>2026/2027</p>
+        <p><b>Group members: Aguenarous Anes, Meradef Taieb Abderraouf, Belaati Amani</b></p>
+        
     </section>
     <!--(CSS): new page, no bullets, no underline on links-->
     <section class="page table_of_contents">
         <h2>Table of Contents</h2>
         <ul>
-            <li><a href="#intro">1 Introduction</a></li>
-            <li><a href="#google">2 Google Services</a>
+            <li><a href="#intro">1 Introduction <span class="dots"></span> 2</a></li>
+            <li><a href="#google">2 Google Services  <span class="dots"></span> 2</a></li>
 
                 <ul>
-                    <li><a href="#gmail">2.1 Gmail</a></li>
-                    <li><a href="#drive">2.2 Google Drive</a></li>
+                    <li><a href="#gmail">2.1 Gmail  <span class="dots"></span> 2</a></li>
+                    <li><a href="#drive">2.2 Google Drive  <span class="dots"></span> 2</a></li>
                 </ul>
             </li>
-            <li><a href="#microsoft">3 Microsoft Tools</a>
+            <li><a href="#microsoft">3 Microsoft Tools <span class="dots"></span> 2</a></li>
                 <ul>
-                    <li><a href="#word">3.1 Word</a></li>
-                    <li><a href="#excel">3.2 Excel</a></li>
-                    <li><a href="#powerpoint">3.3 PowerPoint</a></li>
-                    <li><a href="#teams">3.4 Teams</a></li>
+                    <li><a href="#word">3.1 Word <span class="dots"></span> 2</a></li>
+                    <li><a href="#excel">3.2 Excel <span class="dots"></span> 2</a></li>
+                    <li><a href="#powerpoint">3.3 PowerPoint <span class="dots"></span> 2</a></li>
+                    <li><a href="#teams">3.4 Teams <span class="dots"></span> 2</a></li>
                 </ul>
             </li>
-            <li><a href="#git_github">4 Git and GitHub</a>
+            <li><a href="#git_github">4 Git and GitHub<span class="dots"></span>3</a></li>
                 <ul>
-                    <li><a href="#git">4.1 Git</a></li>
-                    <li><a href="#github">4.2 GitHub</a></li>
+                    <li><a href="#git">4.1 Git<span class="dots"></span>3</a></li>
+                    <li><a href="#github">4.2 GitHub<span class="dots"></span>3</a></li>
                 </ul>
             </li>
-            <li><a href="#overview">5 Tools Overview</a>
+            <li><a href="#overview">5 Tools Overview<span class="dots"></span>4</a>
                 <ul>
-                    <li><a href="#engineers">5.1 ICT Use by Engineers</a></li>
+                    <li><a href="#engineers">5.1 ICT Use by Engineers<span class="dots"></span>4</a></li>
 
                 </ul>
             </li>
-            <li><a href="#study">6 Study: ICT Usefulness by Field</a>
+            <li><a href="#study">6 Study: ICT Usefulness by Field<span class="dots"></span>5</a></li>
                 <ul>
-                    <li><a href="#analysis">6.1 Usefulness Analysis</a></li>
-                    <li><a href="#study-conclusion">6.2 Study Conclusion</a></li>
+                    <li><a href="#analysis">6.1 Usefulness Analysis<span class="dots"></span>5</a></li>
+                    <li><a href="#study-conclusion">6.2 Study Conclusion<span class="dots"></span>5</a></li>
                 </ul>
             </li>
-            <li><a href="#benefits">7 Benefits for the Technology World</a></li>
-            <li><a href="#conclusion">8 Conclusion</a></li>
-            <li><a href="#references">9 References</a></li>
+            <li><a href="#benefits">7 Benefits for the Technology World<span class="dots"></span>6</a></li>
+            <li><a href="#conclusion">8 Conclusion<span class="dots"></span>6</a></li>
+            <li><a href="#references">9 References<span class="dots"></span>7</a></li>
 
         </ul>
+        <p class="num">1</p>
     </section>
 <!--(CSS): new page, style h2 and h3 titles-->
     <section class="page introduction">
@@ -86,6 +88,9 @@
         <p>A presentation program that arranges ideas into slides with text, images, and animations.</p>
         <h3 id="teams">3.4 Teams</h3>
         <p>A collaboration platform for chats, video meetings, and sharing files in one place.</p>
+        <p class="num">2</p>
+    </section>
+    <section class="page">
         <h2 id="git_github">4 Git and GitHub</h2>
         <h3 id="git">4.1 Git</h3>
         <p>Git is a version-control system installed on a computer. Each saved record (a commit) keeps track of changes,
@@ -103,6 +108,7 @@
                 helps a team share and
                 review them.</p>
         </div>
+        <p class="num">3</p>
     </section>
 
     <section class="page">
@@ -184,17 +190,9 @@
         </table>
         <h3 id="engineers">5.1 ICT Use by Engineers</h3>
         <p>Illustrative distribution created by the group; these are not real statistics.</p>
-        <!--(CSS): pie chart with conic-gradient (35, 25, 20, 12, 8), same colors in the legend -->
-        <div class="columns">
-            <div class="col"><div class="bar h8">8</div><p>Cloud</p></div>
-            <div class="col"><div class="bar h8">8</div><p>AI</p></div>
-            <div class="col"><div class="bar h10">10</div><p>Internet</p></div>
-            <div class="col"><div class="bar h9">9</div><p>Mobile</p></div>
-            <div class="col"><div class="bar h9">9</div><p>Networks</p></div>
-            <div class="col"><div class="bar h7">7</div><p>Programming</p></div>
-        </div>
+        
         <p class="axis">Usefulness (out of 10)</p>
-[30/12/2026 02:15] Anes: <div class="pie">
+        <div class="pie">
             <span class="p1">35%</span>
             <span class="p2">25%</span>
             <span class="p3">20%</span>
@@ -202,26 +200,29 @@
             <span class="p5">8%</span>
         </div>
         <ul class="legend">
-            <li>Code (Git, GitHub): 35%</li>
-            <li>Office tools: 25%</li>
-            <li>Communication: 20%</li>
-            <li>Cloud: 12%</li>
-            <li>Other: 8%</li>
+            <li>Code (Git, GitHub)</li>
+            <li>Office tools</li>
+            <li>Communication</li>
+            <li>Cloud</li>
+            <li>Other</li>
         </ul>
+        <p class="num">4</p> 
 
     </section>
     <!--(CSS): each .page starts on a new printed page -->
     <section class="page">
         <h2 id="study">6 Study: ICT Usefulness by Field</h2>
         <p>The chart below shows an indicative group estimate. It is not official statistical data.</p>
-        <!—(CSS): vertical bars, height = value out of 10–>
+       <!--(CSS): vertical bars, height = value out of 10-->
         <div class="columns">
-            <div class="col"><div class="bar h8">8</div><p>Cloud</p></div>
-            <div class="col"><div class="bar h8">8</div><p>AI</p></div>
-            <div class="col"><div class="bar h10">10</div><p>Internet</p></div>
-            <div class="col"><div class="bar h9">9</div><p>Mobile</p></div>
-            <div class="col"><div class="bar h9">9</div><p>Networks</p></div>
-            <div class="col"><div class="bar h7">7</div><p>Programming</p></div>
+            <div class="yaxis"><p>10</p><p>8</p><p>6</p><p>4</p><p>2</p><p>0</p></div>
+            <p class="ytitle">Usefulness (out of 10)</p>
+            <div class="col">8<div class="bar h8"></div><p>Cloud</p></div>
+            <div class="col">8<div class="bar h8"></div><p>AI</p></div>
+            <div class="col">10<div class="bar h10"></div><p>Internet</p></div>
+            <div class="col">9<div class="bar h9"></div><p>Mobile</p></div>
+            <div class="col">9<div class="bar h9"></div><p>Networks</p></div>
+            <div class="col">7<div class="bar h7"></div><p>Programming</p></div>
         </div>
         <p class="axis">Usefulness (out of 10)</p>
         <h3 id="analysis">6.1 Usefulness Analysis</h3>
@@ -249,6 +250,7 @@
             <li>Automation of calculations and repetitive tasks.</li>
             <li>Innovation in healthcare, education, and industry.</li>
         </ul>
+        <p class="num">5</p> 
 
 
     </section>
@@ -267,6 +269,7 @@
         <h2 id="conclusion">8 Conclusion</h2>
         <p>ICT is at the heart of the modern world. Learning to use these tools is an advantage, provided that we
             protect our data and use technology responsibly.</p>
+        <p class="num">6</p> 
 
 
 
@@ -291,6 +294,7 @@
         <div class="note">
           <p>Note on the charts: the distributions and ratings in this report are group estimates for illustration. They are not official statistics.</p>  
         </div>
+        <p class="num">7</p> 
 
     </section>
 
