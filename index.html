@@ -185,7 +185,22 @@
         <h3 id="engineers">5.1 ICT Use by Engineers</h3>
         <p>Illustrative distribution created by the group; these are not real statistics.</p>
         <!--(CSS): pie chart with conic-gradient (35, 25, 20, 12, 8), same colors in the legend -->
-        <div class="pie"></div>
+        <div class="columns">
+            <div class="col"><div class="bar h8">8</div><p>Cloud</p></div>
+            <div class="col"><div class="bar h8">8</div><p>AI</p></div>
+            <div class="col"><div class="bar h10">10</div><p>Internet</p></div>
+            <div class="col"><div class="bar h9">9</div><p>Mobile</p></div>
+            <div class="col"><div class="bar h9">9</div><p>Networks</p></div>
+            <div class="col"><div class="bar h7">7</div><p>Programming</p></div>
+        </div>
+        <p class="axis">Usefulness (out of 10)</p>
+[30/12/2026 02:15] Anes: <div class="pie">
+            <span class="p1">35%</span>
+            <span class="p2">25%</span>
+            <span class="p3">20%</span>
+            <span class="p4">12%</span>
+            <span class="p5">8%</span>
+        </div>
         <ul class="legend">
             <li>Code (Git, GitHub): 35%</li>
             <li>Office tools: 25%</li>
@@ -199,15 +214,16 @@
     <section class="page">
         <h2 id="study">6 Study: ICT Usefulness by Field</h2>
         <p>The chart below shows an indicative group estimate. It is not official statistical data.</p>
-        <!--(CSS): align the bars, no bullets-->
-        <ul class="chart">
-            <li>Cloud <meter max="10" value="8"></meter> 8/10</li>
-            <li>AI <meter max="10" value="8"></meter> 8/10</li>
-            <li>Internet <meter max="10" value="10"></meter> 10/10</li>
-            <li>Mobile <meter max="10" value="9"></meter> 9/10</li>
-            <li>Networks <meter max="10" value="9"></meter> 9/10</li>
-            <li>Programming <meter max="10" value="7"></meter> 7/10</li>
-        </ul>
+        <!—(CSS): vertical bars, height = value out of 10–>
+        <div class="columns">
+            <div class="col"><div class="bar h8">8</div><p>Cloud</p></div>
+            <div class="col"><div class="bar h8">8</div><p>AI</p></div>
+            <div class="col"><div class="bar h10">10</div><p>Internet</p></div>
+            <div class="col"><div class="bar h9">9</div><p>Mobile</p></div>
+            <div class="col"><div class="bar h9">9</div><p>Networks</p></div>
+            <div class="col"><div class="bar h7">7</div><p>Programming</p></div>
+        </div>
+        <p class="axis">Usefulness (out of 10)</p>
         <h3 id="analysis">6.1 Usefulness Analysis</h3>
         <ul>
             <li>Internet (10/10): connects people and services.</li>
