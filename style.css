@@ -111,6 +111,7 @@ td {
     height: 220px;
     border-radius: 50%;
     margin: 20px 40px;
+    position: relative;
     background: conic-gradient(
         #353824 0% 35%,
         #77785c 35% 60%,
@@ -120,6 +121,18 @@ td {
     );
 }
 
+.pie span {
+    position: absolute;
+    font-size: 14px;
+    font-weight: bold;
+    transform: translate(-50%, -50%);
+}
+
+.pie .p1 { left: 168px; top: 80px;  color: white; }
+.pie .p2 { left: 120px; top: 174px; color: white; }
+.pie .p3 { left: 43px;  top: 132px; }
+.pie .p4 { left: 48px;  top: 59px;  }
+.pie .p5 { left: 89px;  top: 28px;  }
 .legend {
     display: inline-block;
     vertical-align: middle;
@@ -139,41 +152,61 @@ td {
 .legend li:nth-child(4) { border-color: #d8d8c5; }
 .legend li:nth-child(5) { border-color: #f3f3ea; }
 
-/* ---------- Bar chart with <meter> ---------- */
-.chart {
-    list-style: none;
-    padding: 0;
+/* -——— Column chart (values out of 10) -——— */
+.columns {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    height: 250px;
+    border-left: 2px solid #353824;
+    border-bottom: 2px solid #353824;
+    margin: 30px 0 0 0;
+    padding: 0 10px;
+    background: repeating-linear-gradient(
+        to top,
+        #a5a68a 0px,
+        #a5a68a 1px,
+        transparent 1px,
+        transparent 50px
+    );
 }
 
-.chart li {
-    display: grid;
-    grid-template-columns: 120px 300px 60px;
-    column-gap: 10px;
-    align-items: center;
-    margin: 10px 0;
+.col {
+    width: 60px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    position: relative;
 }
 
-.chart meter {
-    appearance: none;
-    width: 300px;
-    height: 22px;
+.bar {
+    background-color: #353824;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    padding-top: 5px;
 }
 
-/* bar color (Chrome / Edge / Brave) */
-.chart meter::-webkit-meter-bar {
-    background: #e9e9d7;
-    border: 1px solid #353824;
+.h7  { height: 70%; }
+.h8  { height: 80%; }
+.h9  { height: 90%; }
+.h10 { height: 100%; }
+
+.col p {
+    position: absolute;
+    bottom: -40px;
+    width: 100%;
+    margin: 0;
+    text-align: center;
+    font-size: 13px;
 }
 
-.chart meter::-webkit-meter-optimum-value {
-    background: #353824;
+.axis {
+    margin-top: 45px;
+    text-align: center;
+    font-style: italic;
 }
-
-/* bar color (Firefox) */
-.chart meter::-moz-meter-bar {
-    background: #353824;
-}
-
 /* ---------- Links ---------- */
 a {
     color: #353824;
